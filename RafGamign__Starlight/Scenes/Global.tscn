@@ -1,0 +1,51 @@
+[gd_scene load_steps=9 format=3 uid="uid://du7h47g4kqbxm"]
+
+[ext_resource type="Script" path="res://Scenes/Global.gd" id="1_p465t"]
+[ext_resource type="Shader" path="res://Assets/Shaders/Spikr_Spikes.gdshader" id="2_flpyt"]
+[ext_resource type="Script" path="res://Scripts/Nodes/SCSoundManager.gd" id="2_h5wju"]
+[ext_resource type="FontFile" uid="uid://lfyxkqn7db31" path="res://Assets/Fonts/small_5x3.ttf" id="3_50tm8"]
+[ext_resource type="Shader" path="res://Assets/Shaders/ScreenEffects.gdshader" id="5_6kg4t"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ip73o"]
+shader = ExtResource("2_flpyt")
+shader_parameter/invert = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_qnigr"]
+shader = ExtResource("5_6kg4t")
+shader_parameter/transition_value = 0.0
+shader_parameter/transition_color = Color(0.0784314, 0.0941176, 0.180392, 1)
+shader_parameter/shake_intensity = 1.0
+shader_parameter/shake_active = false
+
+[sub_resource type="LabelSettings" id="LabelSettings_j182v"]
+line_spacing = 0.0
+font = ExtResource("3_50tm8")
+font_size = 8
+font_color = Color(0.960784, 1, 0.909804, 1)
+shadow_size = 0
+shadow_color = Color(0.0784314, 0.0941176, 0.180392, 1)
+shadow_offset = Vector2(0, 1)
+
+[node name="Global" type="CanvasLayer"]
+layer = 128
+script = ExtResource("1_p465t")
+spikr_alt_mat = SubResource("ShaderMaterial_ip73o")
+
+[node name="SCSoundManager" type="Node" parent="."]
+script = ExtResource("2_h5wju")
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+
+[node name="ScreenEffects" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_qnigr")
+offset_right = 416.0
+offset_bottom = 240.0
+mouse_filter = 2
+
+[node name="Info" type="Label" parent="."]
+offset_left = 2.0
+offset_top = 232.0
+offset_right = 30.0
+offset_bottom = 239.0
+text = "0 FPS"
+label_settings = SubResource("LabelSettings_j182v")

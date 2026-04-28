@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://hdpkob4xurc8"]
+
+[ext_resource type="Texture2D" uid="uid://d02sn5435q18x" path="res://End (Idle).png" id="1_4k5j2"]
+[ext_resource type="Script" uid="uid://d608hf0bd86s" path="res://Scenes/trophy.gd" id="1_kn7si"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4k5j2"]
+size = Vector2(44, 43)
+
+[node name="Area2D" type="Area2D"]
+scale = Vector2(3, 3)
+script = ExtResource("1_kn7si")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+texture = ExtResource("1_4k5j2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 10.5)
+shape = SubResource("RectangleShape2D_4k5j2")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

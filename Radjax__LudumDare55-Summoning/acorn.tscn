@@ -1,0 +1,175 @@
+[gd_scene load_steps=21 format=3 uid="uid://c5b2uj1tgjer"]
+
+[ext_resource type="Script" path="res://acorn.gd" id="1_fmk0k"]
+[ext_resource type="Texture2D" uid="uid://ef03qbgo8km4" path="res://Assets/Animations/acorn-thrown-Sheet.png" id="2_tdyyp"]
+[ext_resource type="Texture2D" uid="uid://bqp0lj41u1v1p" path="res://Assets/Animations/acorn-impact-Sheet.png" id="3_kgutw"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ron4k"]
+radius = 4.12311
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yfpu2"]
+atlas = ExtResource("2_tdyyp")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tjpaf"]
+atlas = ExtResource("2_tdyyp")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c3xkf"]
+atlas = ExtResource("2_tdyyp")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p6ysr"]
+atlas = ExtResource("2_tdyyp")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nohd6"]
+atlas = ExtResource("2_tdyyp")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6rmwi"]
+atlas = ExtResource("2_tdyyp")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_veoef"]
+atlas = ExtResource("2_tdyyp")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s4nat"]
+atlas = ExtResource("3_kgutw")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t8fpe"]
+atlas = ExtResource("3_kgutw")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mskyt"]
+atlas = ExtResource("3_kgutw")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yla5w"]
+atlas = ExtResource("3_kgutw")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlxnk"]
+atlas = ExtResource("3_kgutw")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1r3nd"]
+atlas = ExtResource("3_kgutw")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ncvuq"]
+atlas = ExtResource("3_kgutw")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_77ii3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yfpu2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tjpaf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c3xkf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p6ysr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nohd6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6rmwi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_veoef")
+}],
+"loop": true,
+"name": &"default",
+"speed": 30.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s4nat")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t8fpe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mskyt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yla5w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlxnk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1r3nd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ncvuq")
+}],
+"loop": false,
+"name": &"exploding",
+"speed": 5.0
+}]
+
+[sub_resource type="GDScript" id="GDScript_ewvfm"]
+resource_name = "AcornStateMachine"
+script/source = "extends StateMachine
+
+
+func _ready():
+	add_state(\"idle\")
+	add_state(\"exploding\")
+	call_deferred(\"_set_state\", states.idle)
+	
+func _input(event):
+	if([states.idle, states.exploding].has(state)):
+		pass
+func _state_logic(delta):
+	pass
+	#parent._apply_movement()
+func _get_transition(delta):
+	match state:
+		states.idle:
+			if parent.hit == true:
+				return states.exploding
+		states.exploding:
+			if !parent.acorn_animation.is_playing():
+				return states.idle
+	return null
+				
+func _enter_state(new_state, old_state):
+	match new_state:
+		states.idle:
+			parent.acorn_animation.animation = \"default\"
+		states.exploding:
+			parent.acorn_animation.animation = \"exploding\"
+func _exit_state(old_state, new_state):
+	match new_state:
+		states.exploding:
+			parent.queue_free()
+"
+
+[node name="Acorn" type="CharacterBody2D" groups=["acorn"]]
+collision_layer = 36
+collision_mask = 36
+script = ExtResource("1_fmk0k")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_ron4k")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_77ii3")
+animation = &"exploding"
+autoplay = "default"
+
+[node name="AcornStateMachine" type="Node" parent="."]
+script = SubResource("GDScript_ewvfm")

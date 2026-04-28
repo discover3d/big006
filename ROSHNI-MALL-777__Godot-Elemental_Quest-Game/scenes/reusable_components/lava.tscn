@@ -1,0 +1,58 @@
+[gd_scene load_steps=9 format=3 uid="uid://c1auuafdp4gwm"]
+
+[ext_resource type="Texture2D" uid="uid://cieadr5xbmml7" path="res://assets/Sprites/Lava/Short-Lava-F1.png" id="1_3f1v5"]
+[ext_resource type="Texture2D" uid="uid://bl85hcbjaqdyq" path="res://assets/Sprites/Lava/Short-Lava-F2.png" id="2_axrox"]
+[ext_resource type="Texture2D" uid="uid://dwthcjtmtcw8" path="res://assets/Sprites/Lava/Short-Lava-F3.png" id="3_jj87t"]
+[ext_resource type="Texture2D" uid="uid://d4btcduw44850" path="res://assets/Sprites/Lava/Short-Lava-F4.png" id="4_gfs2l"]
+[ext_resource type="Texture2D" uid="uid://4kf087gtgj76" path="res://assets/Sprites/Lava/Short-Lava-F5.png" id="5_xpc70"]
+[ext_resource type="Script" path="res://scripts/reusable_scripts/lavascript.gd" id="6_o4ny0"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u0n12"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_3f1v5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_axrox")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_jj87t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_gfs2l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_xpc70")
+}],
+"loop": true,
+"name": &"lava",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s4urg"]
+size = Vector2(131, 30)
+
+[node name="lava" type="Node2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_u0n12")
+animation = &"lava"
+autoplay = "lava"
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+collision_layer = 4
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
+polygon = PackedVector2Array(-72, -23, -67, -19, -65, -17, -61, -15, -59, -12, -57, -9, -54, -8, -51, -5, -48, -4, -46, -1, -42, 2, -40, 3, 41, 4, 43, 1, 46, -1, 48, -2, 51, -3, 54, -7, 57, -10, 61, -13, 65, -17, 69, -20, 71, -22, 72, 23, -71, 23)
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_layer = 8
+script = ExtResource("6_o4ny0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(-0.5, -11)
+shape = SubResource("RectangleShape2D_s4urg")
+debug_color = Color(0, 0.632148, 0.454621, 0.42)
+
+[connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]

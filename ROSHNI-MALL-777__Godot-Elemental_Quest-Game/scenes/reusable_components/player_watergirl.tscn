@@ -1,0 +1,100 @@
+[gd_scene load_steps=19 format=3 uid="uid://bmcmb73f56sv2"]
+
+[ext_resource type="Texture2D" uid="uid://tdtaiyacr8qo" path="res://assets/Sprites/character/watergirl/watergirl_death_01.png" id="1_hq2qj"]
+[ext_resource type="Texture2D" uid="uid://cm6tbdgxjt0qe" path="res://assets/Sprites/character/watergirl/watergirl_death_02.png" id="2_785du"]
+[ext_resource type="Texture2D" uid="uid://dcwoewmyjd2ko" path="res://assets/Sprites/character/watergirl/watergirl_death_03.png" id="3_3k0u4"]
+[ext_resource type="Texture2D" uid="uid://dsbgscfwkt0om" path="res://assets/Sprites/character/watergirl/watergirl_death_04.png" id="4_3hlrs"]
+[ext_resource type="Texture2D" uid="uid://ofem5bix8me1" path="res://assets/Sprites/character/watergirl/watergirl_death_05.png" id="5_hq0xy"]
+[ext_resource type="Texture2D" uid="uid://ca57ftkr5stsr" path="res://assets/Sprites/character/watergirl/watergirl_death_06.png" id="6_x11ha"]
+[ext_resource type="Texture2D" uid="uid://bvu6cntyn3byu" path="res://assets/Sprites/character/watergirl/watergirl_death_07.png" id="7_47cep"]
+[ext_resource type="Texture2D" uid="uid://bo3tpwf7s1qdp" path="res://assets/Sprites/character/watergirl/watergirl_idle_1.png" id="8_xili5"]
+[ext_resource type="Texture2D" uid="uid://dwp7cy7tm12xe" path="res://assets/Sprites/character/watergirl/watergirl_run_01.png" id="9_5iy05"]
+[ext_resource type="Texture2D" uid="uid://x86y0ysfq5ki" path="res://assets/Sprites/character/watergirl/watergirl_run_02.png" id="10_tpe8g"]
+[ext_resource type="Texture2D" uid="uid://01tfwp8kp66o" path="res://assets/Sprites/character/watergirl/watergirl_run_03.png" id="11_odopx"]
+[ext_resource type="Texture2D" uid="uid://drqv0rtn6hjvo" path="res://assets/Sprites/character/watergirl/watergirl_run_04.png" id="12_l6whn"]
+[ext_resource type="Texture2D" uid="uid://d1ht6231yhac" path="res://assets/Sprites/character/watergirl/watergirl_run_05.png" id="13_p6dby"]
+[ext_resource type="Texture2D" uid="uid://cfnn2hma0rc2a" path="res://assets/Sprites/character/watergirl/watergirl_run_06.png" id="14_rormx"]
+[ext_resource type="Texture2D" uid="uid://cm3g7qstvkjdi" path="res://assets/Sprites/character/watergirl/watergirl_run_07.png" id="15_bbe28"]
+[ext_resource type="Texture2D" uid="uid://q011udoavjrc" path="res://assets/Sprites/character/watergirl/watergirl_run_08.png" id="16_e4q57"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3mfta"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_hq2qj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_785du")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_3k0u4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_3hlrs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hq0xy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_x11ha")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_47cep")
+}],
+"loop": true,
+"name": &"death",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_xili5")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_5iy05")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_tpe8g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_odopx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_l6whn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_p6dby")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_rormx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_bbe28")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_e4q57")
+}],
+"loop": true,
+"name": &"run",
+"speed": 10.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_rojsr"]
+radius = 25.0
+height = 76.0
+
+[node name="watergirl" type="CharacterBody2D"]
+collision_mask = 254
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_3mfta")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1, 31)
+shape = SubResource("CapsuleShape2D_rojsr")
+debug_color = Color(0.80699, 0, 0.342932, 0.42)

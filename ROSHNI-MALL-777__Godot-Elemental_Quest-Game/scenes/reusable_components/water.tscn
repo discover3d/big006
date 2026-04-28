@@ -1,0 +1,57 @@
+[gd_scene load_steps=9 format=3 uid="uid://d01o1rymm8gk6"]
+
+[ext_resource type="Texture2D" uid="uid://dvesxy1mgsa7p" path="res://assets/Sprites/Lava/Short-Water-F1.png" id="1_d5nsb"]
+[ext_resource type="Texture2D" uid="uid://d1ot55u1w2mqh" path="res://assets/Sprites/Lava/Short-Water-F2.png" id="2_i36s3"]
+[ext_resource type="Texture2D" uid="uid://hs41pq3ydmdo" path="res://assets/Sprites/Lava/Short-Water-F3.png" id="3_p5se8"]
+[ext_resource type="Texture2D" uid="uid://bd2utqvmxtmhx" path="res://assets/Sprites/Lava/Short-Water-F4.png" id="4_o7pqs"]
+[ext_resource type="Texture2D" uid="uid://dxyjtb5xi71b5" path="res://assets/Sprites/Lava/Short-Water-F5.png" id="5_jpt7g"]
+[ext_resource type="Script" path="res://scripts/reusable_scripts/waterscript.gd" id="6_7nw12"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pwxvv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_d5nsb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_i36s3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_p5se8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_o7pqs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_jpt7g")
+}],
+"loop": true,
+"name": &"water",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g2mgm"]
+size = Vector2(124, 31)
+
+[node name="water" type="Node2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_pwxvv")
+animation = &"water"
+autoplay = "water"
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+collision_layer = 16
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
+polygon = PackedVector2Array(-71, -22, -69, -21, -68, -20, -66, -18, -64, -16, -62, -15, -60, -14, -59, -12, -58, -9, -56, -8, -53, -7, -51, -5, -48, -3, -46, -1, -43, 2, 42, 4, 44, 2, 46, -1, 48, -2, 51, -2, 55, -6, 60, -12, 63, -15, 67, -18, 71, -21, 72, -23, 72, 24, -72, 24)
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_layer = 32
+script = ExtResource("6_7nw12")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(0, -11.5)
+shape = SubResource("RectangleShape2D_g2mgm")
+
+[connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]

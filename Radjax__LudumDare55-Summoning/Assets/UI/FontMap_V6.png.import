@@ -1,0 +1,22 @@
+[remap]
+
+importer="font_data_image"
+type="FontFile"
+uid="uid://y2ygsqaqsu5f"
+path="res://.godot/imported/FontMap_V6.png-6f8b78d2e884309be5e849870d4736be.fontdata"
+
+[deps]
+
+source_file="res://Assets/UI/FontMap_V6.png"
+dest_files=["res://.godot/imported/FontMap_V6.png-6f8b78d2e884309be5e849870d4736be.fontdata"]
+
+[params]
+
+character_ranges=PackedStringArray("0-127")
+columns=16
+rows=8
+image_margin=Rect2i(0, 0, 0, 0)
+character_margin=Rect2i(0, 0, 0, 0)
+fallbacks=[]
+compress=true
+scaling_mode=2

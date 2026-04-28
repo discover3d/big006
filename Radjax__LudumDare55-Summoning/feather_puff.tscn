@@ -1,0 +1,200 @@
+[gd_scene load_steps=23 format=3 uid="uid://bbr18vm32j3q"]
+
+[ext_resource type="Script" path="res://feather_puff.gd" id="1_hour6"]
+[ext_resource type="Texture2D" uid="uid://cbotmnt0tclx3" path="res://Assets/Animations/feathers-Sheet.png" id="1_uspsf"]
+[ext_resource type="Texture2D" uid="uid://bw17dn66qqr5q" path="res://Assets/Animations/bird_flame.png" id="2_tiwee"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1csh3"]
+atlas = ExtResource("2_tiwee")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aejmy"]
+atlas = ExtResource("2_tiwee")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e0qsd"]
+atlas = ExtResource("2_tiwee")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8joih"]
+atlas = ExtResource("2_tiwee")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wh3oc"]
+atlas = ExtResource("2_tiwee")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mqb2d"]
+atlas = ExtResource("2_tiwee")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a8wht"]
+atlas = ExtResource("2_tiwee")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1lujd"]
+atlas = ExtResource("2_tiwee")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jo5r4"]
+atlas = ExtResource("1_uspsf")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qx14h"]
+atlas = ExtResource("1_uspsf")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l7nyb"]
+atlas = ExtResource("1_uspsf")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ijsf8"]
+atlas = ExtResource("1_uspsf")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5d00w"]
+atlas = ExtResource("1_uspsf")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fm8s7"]
+atlas = ExtResource("1_uspsf")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m1xwe"]
+atlas = ExtResource("1_uspsf")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8vwxl"]
+atlas = ExtResource("1_uspsf")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_63qrp"]
+atlas = ExtResource("1_uspsf")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_be0de"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1csh3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aejmy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e0qsd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8joih")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wh3oc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mqb2d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a8wht")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1lujd")
+}],
+"loop": true,
+"name": &"bird_flame",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jo5r4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qx14h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l7nyb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ijsf8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5d00w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fm8s7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m1xwe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8vwxl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_63qrp")
+}],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="GDScript" id="GDScript_mkfc2"]
+resource_name = "FeatherPuffStateMachine"
+script/source = "extends StateMachine
+
+func _ready():
+	add_state(\"idle\")
+	add_state(\"dying\")
+	add_state(\"flame\")
+	call_deferred(\"_set_state\", states.idle)
+	
+func _input(event):
+	if([states.idle, states.dying].has(state)):
+		pass
+func _state_logic(delta):
+	pass
+func _get_transition(delta):
+	match state:
+		states.idle:
+			if parent.isSpawned == true && parent.animationFinished == false:
+				if(parent.animationLocal == \"Dying\"):
+					return states.dying
+				if(parent.animationLocal == \"Fire\"):
+					return states.flame
+		states.dying:
+			if !parent.animated_sprite_2d.is_playing:
+				return states.idle
+		states.flame:
+			if !parent.animated_sprite_2d.is_playing:
+				return states.idle
+	return null
+				
+func _enter_state(new_state, old_state):
+	match new_state:
+		states.dying:
+			parent.animated_sprite_2d.animation = \"default\"
+		states.flame:
+			parent.animated_sprite_2d.animation = \"bird_flame\"
+func _exit_state(old_state, new_state):
+	match old_state:
+		states.dying:
+			parent.animation_finished = true
+			parent.queue_free()
+		states.flame:
+			parent.animation_finished = true
+			parent.queue_free()
+	pass
+"
+
+[node name="FeatherPuff" type="Node2D"]
+z_index = 1
+position = Vector2(189, 139)
+script = ExtResource("1_hour6")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+scale = Vector2(1.5, 1.5)
+sprite_frames = SubResource("SpriteFrames_be0de")
+animation = &"bird_flame"
+autoplay = "default"
+
+[node name="FeatherPuffStateMachine" type="Node" parent="."]
+script = SubResource("GDScript_mkfc2")

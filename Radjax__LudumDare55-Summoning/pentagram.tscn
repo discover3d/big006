@@ -1,0 +1,41 @@
+[gd_scene load_steps=6 format=3 uid="uid://hxtt56it6nna"]
+
+[ext_resource type="Texture2D" uid="uid://dkc2xrwqwmou" path="res://Assets/Animations/pentagram-Sheet.png" id="1_vn2wv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_328k6"]
+atlas = ExtResource("1_vn2wv")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_coqi3"]
+atlas = ExtResource("1_vn2wv")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yaro1"]
+atlas = ExtResource("1_vn2wv")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wapa4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_328k6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_coqi3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yaro1")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Pentagram" type="Node"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+z_index = 3
+texture_filter = 1
+position = Vector2(213, 129)
+sprite_frames = SubResource("SpriteFrames_wapa4")
+autoplay = "default"

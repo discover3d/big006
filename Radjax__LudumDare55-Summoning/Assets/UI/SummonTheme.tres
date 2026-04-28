@@ -1,0 +1,63 @@
+[gd_resource type="Theme" load_steps=9 format=3 uid="uid://c77ph37bundqb"]
+
+[ext_resource type="Texture2D" uid="uid://b26un5ivmcrd3" path="res://Assets/UI/Frame Base Test.png" id="1_r6soe"]
+[ext_resource type="FontFile" uid="uid://y2ygsqaqsu5f" path="res://Assets/UI/FontMap_V6.png" id="1_wooof"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3d1wp"]
+texture = ExtResource("1_r6soe")
+texture_margin_left = 6.0
+texture_margin_top = 5.0
+texture_margin_right = 7.0
+texture_margin_bottom = 9.0
+region_rect = Rect2(0, 39, 32, 32)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yuyf8"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mc1c0"]
+texture = ExtResource("1_r6soe")
+texture_margin_left = 6.0
+texture_margin_top = 7.0
+texture_margin_right = 4.0
+texture_margin_bottom = 5.0
+region_rect = Rect2(34, 39, 32, 32)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kkawc"]
+texture = ExtResource("1_r6soe")
+texture_margin_left = 5.0
+texture_margin_top = 2.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+expand_margin_left = 4.0
+expand_margin_right = 2.0
+region_rect = Rect2(0, 105, 128, 20)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ogt4n"]
+texture = ExtResource("1_r6soe")
+texture_margin_top = 2.0
+texture_margin_bottom = 4.0
+region_rect = Rect2(4, 82, 121, 20)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_n57j2"]
+texture = ExtResource("1_r6soe")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
+region_rect = Rect2(0, 0, 48, 32)
+
+[resource]
+default_font = ExtResource("1_wooof")
+Button/colors/icon_pressed_color = Color(1, 1, 1, 1)
+Button/constants/h_separation = 4
+Button/constants/icon_max_width = 0
+Button/constants/outline_size = 0
+Button/font_sizes/font_size = 16
+Button/fonts/font = ExtResource("1_wooof")
+Button/styles/disabled = SubResource("StyleBoxTexture_3d1wp")
+Button/styles/focus = SubResource("StyleBoxEmpty_yuyf8")
+Button/styles/hover = SubResource("StyleBoxTexture_3d1wp")
+Button/styles/normal = SubResource("StyleBoxTexture_3d1wp")
+Button/styles/pressed = SubResource("StyleBoxTexture_mc1c0")
+ProgressBar/styles/background = SubResource("StyleBoxTexture_kkawc")
+ProgressBar/styles/fill = SubResource("StyleBoxTexture_ogt4n")
+TextEdit/styles/normal = SubResource("StyleBoxTexture_n57j2")

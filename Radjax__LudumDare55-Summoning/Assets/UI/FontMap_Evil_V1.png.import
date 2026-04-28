@@ -1,0 +1,22 @@
+[remap]
+
+importer="font_data_image"
+type="FontFile"
+uid="uid://dywj8tv68ypya"
+path="res://.godot/imported/FontMap_Evil_V1.png-94640dc734780c1541f985781c1fab06.fontdata"
+
+[deps]
+
+source_file="res://Assets/UI/FontMap_Evil_V1.png"
+dest_files=["res://.godot/imported/FontMap_Evil_V1.png-94640dc734780c1541f985781c1fab06.fontdata"]
+
+[params]
+
+character_ranges=PackedStringArray("0-127")
+columns=16
+rows=8
+image_margin=Rect2i(0, 0, 0, 0)
+character_margin=Rect2i(0, 0, 0, 0)
+fallbacks=[]
+compress=true
+scaling_mode=2

@@ -1,0 +1,108 @@
+[gd_scene load_steps=15 format=3 uid="uid://wwls6kp5omgb"]
+
+[ext_resource type="Script" path="res://Portal.gd" id="1_25sxd"]
+[ext_resource type="Texture2D" uid="uid://byaoa2b18msx6" path="res://Assets/Animations/portal-Sheet.png" id="2_0601c"]
+[ext_resource type="Script" path="res://Transition.gd" id="3_ke15a"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pow1a"]
+atlas = ExtResource("2_0601c")
+region = Rect2(0, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_up83j"]
+atlas = ExtResource("2_0601c")
+region = Rect2(32, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h28fe"]
+atlas = ExtResource("2_0601c")
+region = Rect2(64, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_njpbp"]
+atlas = ExtResource("2_0601c")
+region = Rect2(96, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7jc3y"]
+atlas = ExtResource("2_0601c")
+region = Rect2(128, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0m32u"]
+atlas = ExtResource("2_0601c")
+region = Rect2(160, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_38ylt"]
+atlas = ExtResource("2_0601c")
+region = Rect2(192, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6c4bo"]
+atlas = ExtResource("2_0601c")
+region = Rect2(224, 0, 32, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4uhji"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pow1a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_up83j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h28fe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_njpbp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7jc3y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0m32u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_38ylt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6c4bo")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_hat8k"]
+height = 40.2174
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v2bvu"]
+size = Vector2(27, 74)
+
+[node name="Portal" type="CharacterBody2D" groups=["transitionPortal"]]
+collision_layer = 4
+collision_mask = 4
+script = ExtResource("1_25sxd")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_4uhji")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+scale = Vector2(1, 1.84)
+shape = SubResource("CapsuleShape2D_hat8k")
+
+[node name="Transition" type="CharacterBody2D" parent="." groups=["transitionPortal"]]
+texture_filter = 1
+position = Vector2(-15, -126)
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("3_ke15a")
+
+[node name="Area2D" type="Area2D" parent="Transition"]
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Transition/Area2D"]
+position = Vector2(15, 125)
+shape = SubResource("RectangleShape2D_v2bvu")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+
+[connection signal="body_entered" from="Transition/Area2D" to="Transition" method="_on_area_2d_body_entered"]

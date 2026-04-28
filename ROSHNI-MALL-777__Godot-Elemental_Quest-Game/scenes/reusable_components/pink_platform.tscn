@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3 uid="uid://bhm4noqgh5wbg"]
+
+[ext_resource type="Texture2D" uid="uid://c7pwlrnmtnsww" path="res://assets/Sprites/Platform/Purple-Platform-Off-Idle.png" id="1_04bdf"]
+[ext_resource type="Script" path="res://scripts/pink_platform.gd" id="1_ckvd7"]
+[ext_resource type="Texture2D" uid="uid://bu84dfs2bpnu7" path="res://assets/Sprites/Platform/Purple-Platform-Off-On.png" id="2_gm0pk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3hsgv"]
+size = Vector2(224, 47)
+
+[node name="PinkPlatform" type="StaticBody2D"]
+scale = Vector2(1, 1.00658)
+collision_layer = 2
+script = ExtResource("1_ckvd7")
+active_texture = ExtResource("2_gm0pk")
+idle_texture = ExtResource("1_04bdf")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_04bdf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-3, -1.5)
+shape = SubResource("RectangleShape2D_3hsgv")

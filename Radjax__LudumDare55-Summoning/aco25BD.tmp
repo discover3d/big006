@@ -1,0 +1,125 @@
+[gd_scene load_steps=12 format=3 uid="uid://bew8tw4yrglq7"]
+
+[ext_resource type="Texture2D" uid="uid://bqp0lj41u1v1p" path="res://Assets/Animations/acorn-impact-Sheet.png" id="1_41h2q"]
+
+[sub_resource type="GDScript" id="GDScript_fyv4d"]
+resource_name = "acornExplode"
+script/source = "extends Node2D
+@onready var animated_sprite_2d = $AnimatedSprite2D
+@onready var audio_stream_player_2d = $AudioStreamPlayer2D
+
+# Called when the node enters the scene tree for the first time.
+func _ready():
+	print(\"test\")
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta):
+	pass
+"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g23eb"]
+atlas = ExtResource("1_41h2q")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uwepi"]
+atlas = ExtResource("1_41h2q")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5fpqw"]
+atlas = ExtResource("1_41h2q")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d2c0k"]
+atlas = ExtResource("1_41h2q")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h4gj7"]
+atlas = ExtResource("1_41h2q")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r3s0n"]
+atlas = ExtResource("1_41h2q")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_em7xa"]
+atlas = ExtResource("1_41h2q")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_b321i"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g23eb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uwepi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5fpqw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d2c0k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h4gj7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r3s0n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_em7xa")
+}],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="GDScript" id="GDScript_f6scc"]
+resource_name = "AcornExplodeFSM"
+script/source = "extends StateMachine
+
+func _ready():
+	add_state(\"idle\")
+	add_state(\"finished\")
+	
+func _input(event):
+	if([states.idle, states.finished].has(state)):
+		pass
+func _state_logic(delta):
+	pass
+	#parent._apply_movement()
+func _get_transition(delta):
+	match state:
+		states.idle:
+			if !parent.animated_sprite_2d.is_playing():
+				return states.finished
+
+				
+func _enter_state(new_state, old_state):
+	match new_state:
+		states.idle:
+			parent.acorn_animation.animation = \"default\"
+		states.finished:
+			await (parent.audio_stream_player_2d, \"finished\")
+			parent.queue_free()
+func _exit_state(old_state, new_state):
+	match new_state:
+		states.idle:
+			parent.audio_stream_player_2d.stream = load(\"res://hit-acorn.wav\")
+			parent.audio_stream_player_2d.play()
+"
+
+[node name="AcornExplode" type="Node2D"]
+scale = Vector2(0.5, 0.5)
+script = SubResource("GDScript_fyv4d")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_b321i")
+autoplay = "default"
+
+[node name="AcornExplodeFSM" type="Node" parent="."]
+script = SubResource("GDScript_f6scc")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]

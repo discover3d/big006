@@ -1,0 +1,36 @@
+[gd_scene load_steps=4 format=3 uid="uid://d1kmaixw1fj0b"]
+
+[ext_resource type="Texture2D" uid="uid://ce18vndawjxeo" path="res://Purple.png" id="1_odvrw"]
+[ext_resource type="Texture2D" uid="uid://2xy1jtolb3pm" path="res://Congrats.png" id="2_xjfqp"]
+[ext_resource type="Script" uid="uid://djved17ox8s4t" path="res://exit_button.gd" id="3_nlfrg"]
+
+[node name="Node" type="Node"]
+
+[node name="Background" type="TextureRect" parent="."]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_odvrw")
+stretch_mode = 1
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Congrats" type="Sprite2D" parent="."]
+position = Vector2(569, 239)
+texture = ExtResource("2_xjfqp")
+
+[node name="ExitButton" type="Button" parent="."]
+offset_left = 476.0
+offset_top = 381.0
+offset_right = 595.0
+offset_bottom = 439.0
+theme_override_font_sizes/font_size = 32
+text = "EXIT"
+script = ExtResource("3_nlfrg")
+
+[connection signal="pressed" from="ExitButton" to="ExitButton" method="_on_pressed"]

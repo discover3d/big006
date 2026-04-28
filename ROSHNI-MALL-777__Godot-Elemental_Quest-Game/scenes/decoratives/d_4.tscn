@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dyqrpt7mt11g5"]
+
+[ext_resource type="Texture2D" uid="uid://bgb8agf4xw3og" path="res://assets/Sprites/Decoratives-1-green leaf 2.png" id="1_c36fs"]
+
+[node name="D4" type="Sprite2D"]
+texture = ExtResource("1_c36fs")

@@ -1,0 +1,30 @@
+[gd_scene load_steps=5 format=3 uid="uid://sw1cpqmesb80"]
+
+[ext_resource type="Script" path="res://scripts/pink_button.gd" id="1_fsux1"]
+[ext_resource type="Texture2D" uid="uid://c42ogcwtc2m4g" path="res://assets/Sprites/Floor Switch/Purple-Floor-Switch-On.png" id="2_5tj26"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vatke"]
+radius = 36.6742
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_nrnuo"]
+radius = 46.8722
+
+[node name="PinkButton" type="Area2D"]
+script = ExtResource("1_fsux1")
+active_texture = ExtResource("2_5tj26")
+underground_offset = 35.0
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_5tj26")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -10)
+shape = SubResource("CircleShape2D_vatke")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+shape = SubResource("CircleShape2D_nrnuo")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

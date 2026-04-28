@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3 uid="uid://5prh5nqr8de3"]
+
+[ext_resource type="PackedScene" uid="uid://dv40nce6njh3b" path="res://scenes/UI/hearths.tscn" id="1_6r2tn"]
+[ext_resource type="Script" path="res://scripts/health_ui.gd" id="1_ge1ve"]
+
+[node name="CanvasLayer" type="CanvasLayer"]
+
+[node name="hearts_container" type="HBoxContainer" parent="." groups=["ui"]]
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(5.04, 5.04)
+theme_override_constants/separation = 9
+script = ExtResource("1_ge1ve")
+
+[node name="heart_gui" parent="hearts_container" instance=ExtResource("1_6r2tn")]
+layout_mode = 2
+
+[node name="heart_gui4" parent="hearts_container" instance=ExtResource("1_6r2tn")]
+layout_mode = 2
+
+[node name="heart_gui5" parent="hearts_container" instance=ExtResource("1_6r2tn")]
+layout_mode = 2
+
+[node name="heart_gui2" parent="hearts_container" instance=ExtResource("1_6r2tn")]
+layout_mode = 2
+
+[node name="heart_gui3" parent="hearts_container" instance=ExtResource("1_6r2tn")]
+layout_mode = 2

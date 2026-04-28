@@ -1,0 +1,160 @@
+{
+	"video": {
+		"name": "Video Settings",
+		"settings": {
+			"max_fps": {
+				"name": "Max Framerate",
+				"type": "num",
+				"def_value": 60,
+				"min": 10,
+				"max": 250,
+				"step": 10,
+				"swaps": {
+					"250": "Inf"
+				}
+			},
+			"window_scale": {
+				"name": "Window Scale",
+				"type": "num",
+				"def_value": 2,
+				"min": 1,
+				"max": 4,
+				"step": 1,
+				"suffix": "x",
+				"updates": false
+			},
+			"vsync": {
+				"name": "V-Sync",
+				"type": "bool",
+				"def_value": false
+			},
+			"borderless": {
+				"name": "Borderless Window",
+				"type": "bool",
+				"def_value": false,
+				"updates": false
+			},
+			"fullscreen": {
+				"name": "Fullscreen",
+				"type": "bool",
+				"def_value": false
+			},
+			"show_fps": {
+				"name": "Show FPS",
+				"type": "bool",
+				"def_value": true
+			},
+			"pixel_perfect": {
+				"name": "Pixel Perfect Render",
+				"type": "bool",
+				"def_value": false
+			}
+		}
+	},
+	"audio": {
+		"name": "Audio Settings",
+		"settings": {
+			"music_vol": {
+				"name": "Music Volume",
+				"type": "num",
+				"def_value": 70,
+				"min": 0,
+				"max": 100,
+				"step": 1,
+				"swaps": {
+					"0": "Min",
+					"100": "Max"
+				}
+			},
+			"sfx_vol": {
+				"name": "SFX Volume",
+				"type": "num",
+				"def_value": 90,
+				"min": 0,
+				"max": 100,
+				"step": 1,
+				"swaps": {
+					"0": "Min",
+					"100": "Max"
+				}
+			}
+		}
+	},
+	"input": {
+		"name": "Input",
+		"settings": {
+			"left": {
+				"name": "Left",
+				"type": "key",
+				"def_value": [65, 4194319]
+			},
+			"right": {
+				"name": "Right",
+				"type": "key",
+				"def_value": [68, 4194321]
+			},
+			"down": {
+				"name": "Down",
+				"type": "key",
+				"def_value": [83, 4194322]
+			},
+			"up": {
+				"name": "Up",
+				"type": "key",
+				"def_value": [87, 4194320]
+			},
+			"jump": {
+				"name": "Jump",
+				"type": "key",
+				"def_value": [32, 4194320]
+			},
+			"run": {
+				"name": "Run",
+				"type": "key",
+				"def_value": [4194325, 90]
+			},
+			"start": {
+				"name": "Pause",
+				"type": "key",
+				"def_value": [4194305, 4194309]
+			}
+		}
+	},
+	"accessibility": {
+		"name": "Accessibility Settings",
+		"settings": {
+			"screenshake_factor": {
+				"name": "Screenshake Factor",
+				"type": "num",
+				"def_value": 100,
+				"min": 0,
+				"max": 100,
+				"step": 1,
+				"swaps": {
+					"0": "Min",
+					"100": "Max"
+				},
+				"suffix": "%"
+			}
+		}
+	},
+	"customization": {
+		"name": "Customization",
+		"settings": {
+			"tablet_color_scheme": {
+				"name": "Tablet Color Scheme",
+				"type": "num",
+				"def_value": 0,
+				"min": 0,
+				"max": 3,
+				"step": 1,
+				"swaps": {
+					"0": "Blue",
+					"1": "Red",
+					"2": "Purple",
+					"3": "Green"
+				}
+			}
+		}
+	}
+}

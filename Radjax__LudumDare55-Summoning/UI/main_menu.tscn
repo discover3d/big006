@@ -1,0 +1,78 @@
+[gd_scene load_steps=3 format=3 uid="uid://di44dwtqe0x00"]
+
+[ext_resource type="Script" path="res://UI/main_menu.gd" id="1_dwhk7"]
+[ext_resource type="Theme" uid="uid://c77ph37bundqb" path="res://Assets/UI/SummonTheme.tres" id="1_guaxd"]
+
+[node name="Main Menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 300.0
+offset_bottom = 62.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_dwhk7")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 500.0
+offset_bottom = 192.0
+color = Color(0.243137, 0.231373, 0.4, 1)
+
+[node name="Button" type="Button" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 221.0
+offset_top = 97.0
+offset_right = 274.0
+offset_bottom = 127.0
+theme = ExtResource("1_guaxd")
+text = "Start"
+
+[node name="Button2" type="Button" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 221.0
+offset_top = 139.0
+offset_right = 274.0
+offset_bottom = 169.0
+theme = ExtResource("1_guaxd")
+text = "Exit
+"
+
+[node name="Button3" type="Button" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 436.0
+offset_top = 141.0
+offset_right = 489.0
+offset_bottom = 171.0
+theme = ExtResource("1_guaxd")
+text = "Music
+"
+
+[node name="Button4" type="Button" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 381.0
+offset_top = 141.0
+offset_right = 434.0
+offset_bottom = 171.0
+theme = ExtResource("1_guaxd")
+text = "Audio"
+
+[node name="Label" type="Label" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 158.0
+offset_top = 49.0
+offset_right = 278.0
+offset_bottom = 72.0
+scale = Vector2(1.66229, 1.45585)
+theme = ExtResource("1_guaxd")
+text = "Shadow's Hunger"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Button4" to="." method="_on_button_4_pressed"]

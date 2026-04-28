@@ -1,0 +1,300 @@
+[gd_scene load_steps=67 format=3 uid="uid://boknasyoqcqwm"]
+
+[ext_resource type="Script" path="res://scripts/player.gd" id="1_syksa"]
+[ext_resource type="Script" path="res://scripts/bullet_spawner.gd" id="3_4vplt"]
+[ext_resource type="PackedScene" uid="uid://dd30urr6alw7t" path="res://scenes/player_bullet.tscn" id="4_1yxdp"]
+[ext_resource type="Texture2D" uid="uid://dg01gm8gfyk7l" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/idle/idle_1.png" id="4_8n5jo"]
+[ext_resource type="Shader" path="res://scripts/player.gdshader" id="4_sitfq"]
+[ext_resource type="Texture2D" uid="uid://csv0m8701dsav" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/idle/idle_2.png" id="5_0eu8u"]
+[ext_resource type="Texture2D" uid="uid://8atjfyggk6f2" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/idle/idle_3.png" id="6_rd5cs"]
+[ext_resource type="Texture2D" uid="uid://3i7u18uv18tm" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/idle/idle_4.png" id="7_06gbb"]
+[ext_resource type="Texture2D" uid="uid://6c7837npnc7r" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/idle/idle_5.png" id="8_otoee"]
+[ext_resource type="Texture2D" uid="uid://b3gu1ccv7l7gy" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/idle/idle_6.png" id="9_ptnl3"]
+[ext_resource type="Texture2D" uid="uid://dxr8erbbmpp84" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/idle/idle_7.png" id="10_ftl7q"]
+[ext_resource type="Texture2D" uid="uid://dfhjj46hc50sr" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/idle/idle_8.png" id="11_8sfbm"]
+[ext_resource type="Texture2D" uid="uid://ces3oexh1i8qo" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/idle/idle_9.png" id="12_me7qn"]
+[ext_resource type="Texture2D" uid="uid://culrqoc6m72eu" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/idle/idle_10.png" id="13_uhmcy"]
+[ext_resource type="Texture2D" uid="uid://dp0t0mx1bmxtr" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/idle/idle_11.png" id="14_ioqqf"]
+[ext_resource type="Texture2D" uid="uid://siu06dvvi8ua" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/idle/idle_12.png" id="15_2bc6n"]
+[ext_resource type="Texture2D" uid="uid://dvn77g6j3w2rh" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/2_atk/2_atk_1.png" id="16_5rxdf"]
+[ext_resource type="Texture2D" uid="uid://6i8sb3iatjaa" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_1.png" id="16_74jd8"]
+[ext_resource type="Texture2D" uid="uid://cytbs2n7y5x81" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_2.png" id="17_c3m4p"]
+[ext_resource type="Texture2D" uid="uid://bdsrbk1anrufs" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/2_atk/2_atk_2.png" id="17_k5jdf"]
+[ext_resource type="Texture2D" uid="uid://dehlhh5qog457" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_3.png" id="18_cjvnv"]
+[ext_resource type="Texture2D" uid="uid://cpta1g1c4dlw" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/2_atk/2_atk_3.png" id="18_dfk6v"]
+[ext_resource type="Texture2D" uid="uid://dd4jvnfe3xofq" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_4.png" id="19_5oprm"]
+[ext_resource type="Texture2D" uid="uid://by0gxxwjvhmpe" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/2_atk/2_atk_4.png" id="19_bjbws"]
+[ext_resource type="Texture2D" uid="uid://dg4tn8eacbjns" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/2_atk/2_atk_5.png" id="20_br5a6"]
+[ext_resource type="Texture2D" uid="uid://bldyq3a7he034" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_5.png" id="20_umwra"]
+[ext_resource type="Texture2D" uid="uid://ddpw7gjrdwji6" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/2_atk/2_atk_6.png" id="21_e66r5"]
+[ext_resource type="Texture2D" uid="uid://cjh2jdlf2yxrc" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_6.png" id="21_oulsc"]
+[ext_resource type="Texture2D" uid="uid://hlelqn2v7eu2" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_7.png" id="22_8iv28"]
+[ext_resource type="Texture2D" uid="uid://dm5h7shfb5b87" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/2_atk/2_atk_7.png" id="22_tri18"]
+[ext_resource type="Texture2D" uid="uid://yj5jet7xhvlk" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/2_atk/2_atk_8.png" id="23_qjee2"]
+[ext_resource type="Texture2D" uid="uid://cf7iif7qwct83" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_8.png" id="23_xww2b"]
+[ext_resource type="Texture2D" uid="uid://fctx4e8p1rcd" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/2_atk/2_atk_9.png" id="24_j37u6"]
+[ext_resource type="Texture2D" uid="uid://b408gra40nrbu" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_9.png" id="24_kpk5u"]
+[ext_resource type="Texture2D" uid="uid://b4md7c0dwqegr" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_10.png" id="25_tk4kr"]
+[ext_resource type="Texture2D" uid="uid://chsqo25057sak" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/2_atk/2_atk_10.png" id="25_vol1x"]
+[ext_resource type="Texture2D" uid="uid://bac5ylcgpri7g" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/2_atk/2_atk_11.png" id="26_vse5c"]
+[ext_resource type="Texture2D" uid="uid://c050ydru3anbt" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_11.png" id="26_xd0nm"]
+[ext_resource type="Texture2D" uid="uid://bm2q3sbte0xwx" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/2_atk/2_atk_12.png" id="27_j5mp4"]
+[ext_resource type="Texture2D" uid="uid://33c0ygpp11ku" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_12.png" id="27_ma0al"]
+[ext_resource type="Texture2D" uid="uid://cna6e1oehbvk6" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_13.png" id="28_0nyai"]
+[ext_resource type="Texture2D" uid="uid://brf0kiitnlbtt" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/2_atk/2_atk_13.png" id="28_to4e4"]
+[ext_resource type="Texture2D" uid="uid://g84tfxojcy2w" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_14.png" id="29_by0ud"]
+[ext_resource type="Texture2D" uid="uid://ciarqufidvoje" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/2_atk/2_atk_14.png" id="29_xwlj2"]
+[ext_resource type="Texture2D" uid="uid://pppc0xittmwa" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_15.png" id="30_hvobj"]
+[ext_resource type="Texture2D" uid="uid://ba286e41hvicq" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/2_atk/2_atk_15.png" id="30_hyvjg"]
+[ext_resource type="Texture2D" uid="uid://bi8xm1g0t4xx2" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/run/run_1.png" id="31_0dv44"]
+[ext_resource type="Texture2D" uid="uid://cwjg2ccvu0vh2" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_16.png" id="31_kr4p1"]
+[ext_resource type="Texture2D" uid="uid://b5u4o0b51omtx" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_17.png" id="32_5fikd"]
+[ext_resource type="Texture2D" uid="uid://c3gtjcembn7i5" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/run/run_2.png" id="32_r5cai"]
+[ext_resource type="Texture2D" uid="uid://vj8f41gt5v0p" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/run/run_3.png" id="33_2hnpl"]
+[ext_resource type="Texture2D" uid="uid://c6rhadnrhh6o1" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_18.png" id="33_ghhq3"]
+[ext_resource type="Texture2D" uid="uid://c5fpq5uodhbsf" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/run/run_4.png" id="34_mq7w5"]
+[ext_resource type="Texture2D" uid="uid://bg7evrucyhsme" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_19.png" id="34_n6vyc"]
+[ext_resource type="Texture2D" uid="uid://cmnyegm5l5r2e" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/run/run_5.png" id="35_cgxgi"]
+[ext_resource type="Texture2D" uid="uid://b2pdcf3njw4ob" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_20.png" id="35_y2xh7"]
+[ext_resource type="Texture2D" uid="uid://bxt3vc3w24au4" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/run/run_6.png" id="36_a1gbc"]
+[ext_resource type="Texture2D" uid="uid://biwy51sksue5e" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_21.png" id="36_lht07"]
+[ext_resource type="Texture2D" uid="uid://ccgb66f4keu0n" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/run/run_7.png" id="37_1fq0u"]
+[ext_resource type="Texture2D" uid="uid://cmpyof6sslqks" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/jump_full/jump_22.png" id="37_aqh85"]
+[ext_resource type="Texture2D" uid="uid://bjrwxpllmi3ls" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/run/run_8.png" id="38_wmm11"]
+[ext_resource type="Texture2D" uid="uid://efodllbxrxur" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/run/run_9.png" id="39_rmf5c"]
+[ext_resource type="Texture2D" uid="uid://dilyljttkc7o8" path="res://resources/Elementals_Leaf_ranger_Free_v1.0/animations/PNG/run/run_10.png" id="40_k6178"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1qw32"]
+size = Vector2(24, 102.667)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_bddse"]
+shader = ExtResource("4_sitfq")
+shader_parameter/hit_opacity = 0.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_158p0"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_8n5jo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_0eu8u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_rd5cs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_06gbb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_otoee")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ptnl3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ftl7q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_8sfbm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_me7qn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_uhmcy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_ioqqf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_2bc6n")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_74jd8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_c3m4p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_cjvnv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_5oprm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_umwra")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_oulsc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_8iv28")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_xww2b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_kpk5u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_tk4kr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_xd0nm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_ma0al")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_0nyai")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_by0ud")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_hvobj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_kr4p1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_5fikd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_ghhq3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_n6vyc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_y2xh7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_lht07")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_aqh85")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 24.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_5rxdf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_k5jdf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_dfk6v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_bjbws")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_br5a6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_e66r5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_tri18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_qjee2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_j37u6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_vol1x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_vse5c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_j5mp4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_to4e4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_xwlj2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_hyvjg")
+}],
+"loop": true,
+"name": &"normal_atk",
+"speed": 22.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("31_0dv44")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_r5cai")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_2hnpl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_mq7w5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_cgxgi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_a1gbc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_1fq0u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_wmm11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_rmf5c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_k6178")
+}],
+"loop": true,
+"name": &"walk_cicle",
+"speed": 5.0
+}]
+
+[node name="player" type="CharacterBody2D"]
+z_index = 5
+scale = Vector2(1, 0.359999)
+script = ExtResource("1_syksa")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-1, 9.66663)
+shape = SubResource("RectangleShape2D_1qw32")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(1.395, 1.395)
+limit_left = 0
+
+[node name="bullet_spawner" type="Marker2D" parent="."]
+position = Vector2(18, -16.6667)
+gizmo_extents = 150.4
+script = ExtResource("3_4vplt")
+bullet_scene = ExtResource("4_1yxdp")
+
+[node name="animations" type="AnimatedSprite2D" parent="."]
+z_index = 5
+texture_filter = 1
+material = SubResource("ShaderMaterial_bddse")
+position = Vector2(0, -86.1113)
+scale = Vector2(1, 2.33334)
+sprite_frames = SubResource("SpriteFrames_158p0")
+animation = &"idle"

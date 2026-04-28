@@ -1,0 +1,81 @@
+[gd_scene load_steps=13 format=3 uid="uid://i4palgqilwoa"]
+
+[ext_resource type="Script" path="res://grimoire.gd" id="1_6gfm7"]
+[ext_resource type="Texture2D" uid="uid://duxesky1cyyna" path="res://Assets/Animations/grimoire-Sheet.png" id="1_jnmey"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_384a2"]
+atlas = ExtResource("1_jnmey")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dib1p"]
+atlas = ExtResource("1_jnmey")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kdi54"]
+atlas = ExtResource("1_jnmey")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lqsym"]
+atlas = ExtResource("1_jnmey")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_na82t"]
+atlas = ExtResource("1_jnmey")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6olmh"]
+atlas = ExtResource("1_jnmey")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sg5he"]
+atlas = ExtResource("1_jnmey")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0fnwt"]
+atlas = ExtResource("1_jnmey")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_nynox"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_384a2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dib1p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kdi54")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lqsym")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_na82t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6olmh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sg5he")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0fnwt")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_its3h"]
+
+[node name="Grimoire" type="CharacterBody2D"]
+script = ExtResource("1_6gfm7")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_nynox")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_its3h")

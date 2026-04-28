@@ -1,0 +1,290 @@
+[gd_scene load_steps=10 format=4 uid="uid://bbivqseq4a2vp"]
+
+[ext_resource type="Script" uid="uid://c3cvprwxic7fm" path="res://game_manager.gd" id="1_bmsap"]
+[ext_resource type="Texture2D" uid="uid://bptc8yom8yvk6" path="res://Brown.png" id="2_bmsap"]
+[ext_resource type="Texture2D" uid="uid://b676chlsvma3g" path="res://Terrain (16x16).png" id="3_8x87a"]
+[ext_resource type="PackedScene" uid="uid://hygjaw20otwm" path="res://Scenes/main_character.tscn" id="4_ci4mn"]
+[ext_resource type="PackedScene" uid="uid://b2vr0rhqkq4hi" path="res://Scenes/melon.tscn" id="5_sotx7"]
+[ext_resource type="PackedScene" uid="uid://hdpkob4xurc8" path="res://Scenes/trophy.tscn" id="6_ymh28"]
+[ext_resource type="PackedScene" uid="uid://d1kmaixw1fj0b" path="res://congrats.tscn" id="7_bmsap"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7mycd"]
+texture = ExtResource("3_8x87a")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+6:0/0 = 0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:0/0 = 0
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:0/0 = 0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:0/0 = 0
+9:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:0/0 = 0
+10:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+15:0/0 = 0
+17:0/0 = 0
+17:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:0/0 = 0
+18:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:0/0 = 0
+19:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+6:1/0 = 0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:1/0 = 0
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:1/0 = 0
+8:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:1/0 = 0
+9:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:1/0 = 0
+10:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+15:1/0 = 0
+17:1/0 = 0
+17:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:1/0 = 0
+18:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:1/0 = 0
+19:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+6:2/0 = 0
+6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:2/0 = 0
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:2/0 = 0
+8:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:2/0 = 0
+14:2/0 = 0
+15:2/0 = 0
+17:2/0 = 0
+17:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -3.24882, 8, -3.14729, -8, -3.04577)
+18:2/0 = 0
+18:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -3.24882, 8, -3.14729, -8, -3.04577)
+19:2/0 = 0
+19:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -3.24882, 8, -3.14729, -8, -3.04577)
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+6:4/0 = 0
+6:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:4/0 = 0
+7:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:4/0 = 0
+8:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:4/0 = 0
+9:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:4/0 = 0
+10:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:4/0 = 0
+13:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+17:4/0 = 0
+18:4/0 = 0
+19:4/0 = 0
+20:4/0 = 0
+21:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+6:5/0 = 0
+6:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:5/0 = 0
+7:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:5/0 = 0
+8:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:5/0 = 0
+9:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:5/0 = 0
+10:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:5/0 = 0
+13:5/0 = 0
+14:5/0 = 0
+15:5/0 = 0
+17:5/0 = 0
+18:5/0 = 0
+19:5/0 = 0
+20:5/0 = 0
+21:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+6:6/0 = 0
+6:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:6/0 = 0
+7:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:6/0 = 0
+8:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:6/0 = 0
+14:6/0 = 0
+15:6/0 = 0
+17:6/0 = 0
+18:6/0 = 0
+19:6/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+6:8/0 = 0
+6:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:8/0 = 0
+7:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -1.01526, 8, 8, -8, 8)
+8:8/0 = 0
+8:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -1.01526, 8, 8, -8, 8)
+9:8/0 = 0
+9:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -1.01526, 8, 8, -8, 8)
+10:8/0 = 0
+10:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -1.01526, 8, 8, 5.22857, 8, -8, 8)
+12:8/0 = 0
+13:8/0 = 0
+14:8/0 = 0
+15:8/0 = 0
+17:8/0 = 0
+18:8/0 = 0
+19:8/0 = 0
+20:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+6:9/0 = 0
+6:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -1.01526, 8, 8, -8, 8)
+7:9/0 = 0
+7:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -1.01526, 8, 8, -8, 8)
+8:9/0 = 0
+8:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -1.01526, 8, 8, -8, 8)
+9:9/0 = 0
+9:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -1.01526, 8, 8, 5.22857, 8, -8, 8)
+10:9/0 = 0
+10:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -1.01526, 8, 8, 5.22857, 8, -8, 8)
+12:9/0 = 0
+13:9/0 = 0
+14:9/0 = 0
+15:9/0 = 0
+17:9/0 = 0
+18:9/0 = 0
+19:9/0 = 0
+20:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+6:10/0 = 0
+6:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -1.01526, 8, 8, 5.22857, 8, -8, 8)
+7:10/0 = 0
+7:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -1.01526, 8, 8, 5.22857, 8, -8, 8)
+8:10/0 = 0
+8:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -1.01526, 8, 8, 5.22857, 8, -8, 8)
+13:10/0 = 0
+14:10/0 = 0
+15:10/0 = 0
+18:10/0 = 0
+19:10/0 = 0
+20:10/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_272bh"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_7mycd")
+
+[node name="Node" type="Node"]
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("1_bmsap")
+
+[node name="SceneObjects" type="Node" parent="."]
+
+[node name="Pink Background" type="TextureRect" parent="SceneObjects"]
+texture_filter = 1
+offset_right = 3870.0
+offset_bottom = 662.0
+texture = ExtResource("2_bmsap")
+stretch_mode = 1
+
+[node name="Level 3" type="TileMapLayer" parent="SceneObjects"]
+texture_filter = 1
+use_parent_material = true
+scale = Vector2(3, 3)
+tile_map_data = PackedByteArray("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AAAHAAMAAAAHAAgAAAAIAAMAAAAHAAgAAAAJAAMAAAAHAAgAAAAKAAMAAAAHAAgAAAALAAMAAAAIAAgAAAAFAAMAAAAGAAgAAAAGAAQAAAAHAAkAAAAGAAUAAAAHAAoAAAAHAAQAAAAHAAkAAAAHAAUAAAAHAAoAAAAIAAQAAAAHAAkAAAAIAAUAAAAHAAoAAAAJAAQAAAAHAAkAAAAJAAUAAAAHAAoAAAAKAAQAAAAHAAkAAAAKAAUAAAAHAAoAAAALAAQAAAAIAAkAAAALAAUAAAAIAAoAAAAFAAQAAAAGAAkAAAAFAAUAAAAGAAoAAAAQAAQAAAAHAAgAAAARAAQAAAAHAAgAAAASAAQAAAAHAAgAAAAPAAQAAAAGAAgAAAAPAAUAAAAGAAkAAAAPAAYAAAAGAAoAAAATAAQAAAAIAAgAAAATAAUAAAAIAAkAAAATAAYAAAAIAAoAAAAQAAUAAAAHAAkAAAAQAAYAAAAHAAoAAAARAAUAAAAHAAkAAAARAAYAAAAHAAoAAAASAAUAAAAHAAkAAAASAAYAAAAHAAoAAAAUAAQAAAARAAIAAAAVAAQAAAASAAIAAAAWAAQAAAATAAIAAAAYAAQAAAAHAAgAAAAXAAQAAAAGAAgAAAAZAAQAAAAHAAgAAAAYAAUAAAAHAAkAAAAXAAUAAAAGAAkAAAAaAAUAAAAIAAkAAAAZAAUAAAAHAAkAAAAYAAYAAAAHAAoAAAAZAAYAAAAHAAoAAAAaAAQAAAAIAAgAAAAXAAYAAAAGAAoAAAAaAAYAAAAIAAoAAAAkAAMAAAAHAAkAAAAkAAQAAAAHAAkAAAAkAAUAAAAHAAkAAAAkAAYAAAAHAAkAAAAkAAcAAAAHAAkAAAAkAAgAAAAHAAkAAAAkAAkAAAAHAAkAAAAkAAoAAAAHAAkAAAAkAAsAAAAHAAkAAAAkAAwAAAAHAAkAAAAjAAMAAAAGAAkAAAAjAAQAAAAGAAkAAAAjAAUAAAAGAAkAAAAjAAYAAAAGAAkAAAAjAAcAAAAGAAkAAAAjAAgAAAAGAAkAAAAjAAkAAAAGAAkAAAAjAAoAAAAGAAkAAAAjAAsAAAAGAAkAAAAjAAwAAAAGAAkAAAAlAAMAAAAIAAkAAAAlAAQAAAAIAAkAAAAlAAUAAAAIAAkAAAAlAAYAAAAIAAkAAAAlAAcAAAAIAAkAAAAlAAgAAAAIAAkAAAAlAAkAAAAIAAkAAAAlAAoAAAAIAAkAAAAlAAsAAAAIAAkAAAAlAAwAAAAIAAkAAAAkAAIAAAAHAAgAAAAjAAIAAAAGAAgAAAAlAAIAAAAIAAgAAAAfAAUAAAASAAIAAAArAAsAAAAHAAgAAAAsAAsAAAAHAAgAAAAtAAsAAAAHAAgAAAAuAAsAAAAHAAgAAAAqAAsAAAAGAAgAAAAvAAsAAAAIAAgAAAArAAwAAAAHAAkAAAAsAAwAAAAHAAkAAAAtAAwAAAAHAAkAAAAuAAwAAAAHAAkAAAAvAAwAAAAIAAkAAAAqAAwAAAAGAAkAAAA7AAoAAAAHAAkAAAA7AAsAAAAHAAkAAAA7AAwAAAAHAAkAAAA8AAoAAAAHAAkAAAA8AAsAAAAHAAkAAAA8AAwAAAAHAAkAAAA9AAoAAAAHAAkAAAA9AAsAAAAHAAkAAAA9AAwAAAAHAAkAAAA+AAoAAAAHAAkAAAA+AAsAAAAHAAkAAAA+AAwAAAAHAAkAAAA/AAoAAAAHAAkAAAA/AAsAAAAHAAkAAAA/AAwAAAAHAAkAAAA6AAoAAAAGAAkAAAA6AAsAAAAGAAkAAAA6AAwAAAAGAAkAAABAAAkAAAAHAAkAAABAAAoAAAAHAAkAAABAAAsAAAAHAAkAAABAAAwAAAAHAAkAAAA6AAkAAAAGAAgAAAA7AAkAAAAHAAgAAAA8AAkAAAAHAAgAAAA9AAkAAAAHAAgAAAA+AAkAAAAHAAgAAAA/AAkAAAAHAAgAAABAAAgAAAAGAAgAAABBAAgAAAAHAAgAAABCAAgAAAAIAAgAAABBAAkAAAAHAAkAAABBAAoAAAAHAAkAAABBAAsAAAAHAAkAAABBAAwAAAAHAAkAAABCAAkAAAAIAAkAAABCAAoAAAAIAAkAAABCAAsAAAAIAAkAAABCAAwAAAAIAAkAAABHAAYAAAAHAAkAAABHAAcAAAAHAAkAAABHAAgAAAAHAAkAAABHAAkAAAAHAAkAAABHAAoAAAAHAAkAAABHAAsAAAAHAAkAAABHAAwAAAAHAAkAAABHAAUAAAAHAAkAAABHAAQAAAAHAAgAAABGAAUAAAAGAAkAAABGAAYAAAAGAAkAAABGAAcAAAAGAAkAAABGAAgAAAAGAAkAAABGAAkAAAAGAAkAAABGAAoAAAAGAAkAAABGAAsAAAAGAAkAAABGAAwAAAAGAAkAAABIAAUAAAAIAAkAAABIAAYAAAAIAAkAAABIAAcAAAAIAAkAAABIAAgAAAAIAAkAAABIAAkAAAAIAAkAAABIAAoAAAAIAAkAAABIAAsAAAAIAAkAAABIAAwAAAAIAAkAAABGAAQAAAAGAAgAAABIAAQAAAAIAAgAAAA6AAQAAAAHAAkAAAA7AAQAAAAHAAkAAAA8AAQAAAAHAAkAAAA9AAQAAAAHAAkAAAA+AAQAAAAHAAkAAAA5AAQAAAAGAAkAAAA/AAQAAAAIAAkAAAA6AAUAAAAHAAoAAAA7AAUAAAAHAAoAAAA8AAUAAAAHAAoAAAA9AAUAAAAHAAoAAAA+AAUAAAAHAAoAAAA5AAUAAAAGAAoAAAA/AAUAAAAIAAoAAAA6AAMAAAAHAAgAAAA7AAMAAAAHAAgAAAA8AAMAAAAHAAgAAAA9AAMAAAAHAAgAAAA+AAMAAAAHAAgAAAA/AAMAAAAIAAgAAAA5AAMAAAAGAAgAAAAtAAAAAAAHAAkAAAAtAAEAAAAHAAkAAAAtAAIAAAAHAAkAAAAuAAAAAAAHAAkAAAAuAAEAAAAHAAkAAAAuAAIAAAAHAAkAAAAvAAAAAAAHAAkAAAAvAAEAAAAHAAkAAAAvAAIAAAAHAAkAAAAwAAAAAAAHAAkAAAAwAAEAAAAHAAkAAAAwAAIAAAAHAAkAAAAxAAAAAAAHAAkAAAAxAAEAAAAHAAkAAAAxAAIAAAAHAAkAAAAyAAAAAAAHAAkAAAAyAAEAAAAHAAkAAAAyAAIAAAAHAAkAAAAsAAAAAAAGAAkAAAAsAAEAAAAGAAkAAAAsAAIAAAAGAAkAAAAsAAMAAAAGAAkAAAAzAAAAAAAIAAkAAAAzAAEAAAAIAAkAAAAzAAIAAAAIAAkAAAAzAAMAAAAIAAkAAAAtAAMAAAAHAAkAAAAuAAMAAAAHAAkAAAAvAAMAAAAHAAkAAAAwAAMAAAAHAAkAAAAxAAMAAAAHAAkAAAAyAAMAAAAHAAkAAAAtAAQAAAAHAAgAADAuAAQAAAAHAAgAADAvAAQAAAAHAAgAADAwAAQAAAAHAAgAADAxAAQAAAAHAAgAADAyAAQAAAAHAAgAADAsAAQAAAAIAAgAADAzAAQAAAAGAAgAADAUAAwAAAAGAAgAAAAVAAwAAAAHAAgAAAAWAAwAAAAHAAgAAAAXAAwAAAAHAAgAAAAYAAwAAAAHAAgAAAAZAAwAAAAIAAgAAAA=")
+tile_set = SubResource("TileSet_272bh")
+
+[node name="Player" parent="SceneObjects" instance=ExtResource("4_ci4mn")]
+position = Vector2(297, 406)
+
+[node name="Melons" type="Node" parent="SceneObjects"]
+
+[node name="Melon" parent="SceneObjects/Melons" instance=ExtResource("5_sotx7")]
+position = Vector2(27, 274)
+
+[node name="Melon2" parent="SceneObjects/Melons" instance=ExtResource("5_sotx7")]
+position = Vector2(451, 510)
+
+[node name="Melon3" parent="SceneObjects/Melons" instance=ExtResource("5_sotx7")]
+position = Vector2(408, 123)
+
+[node name="Melon4" parent="SceneObjects/Melons" instance=ExtResource("5_sotx7")]
+position = Vector2(1034, 312)
+
+[node name="Melon5" parent="SceneObjects/Melons" instance=ExtResource("5_sotx7")]
+position = Vector2(1511, 222)
+
+[node name="Melon6" parent="SceneObjects/Melons" instance=ExtResource("5_sotx7")]
+position = Vector2(2156, 509)
+
+[node name="Melon7" parent="SceneObjects/Melons" instance=ExtResource("5_sotx7")]
+position = Vector2(2390, 263)
+
+[node name="Melon8" parent="SceneObjects/Melons" instance=ExtResource("5_sotx7")]
+position = Vector2(2910, 125)
+
+[node name="Melon9" parent="SceneObjects/Melons" instance=ExtResource("5_sotx7")]
+position = Vector2(3433, 173)
+
+[node name="Melon10" parent="SceneObjects/Melons" instance=ExtResource("5_sotx7")]
+position = Vector2(2945, 414)
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="Panel" type="Panel" parent="UI"]
+offset_left = 23.0
+offset_top = 19.0
+offset_right = 258.0
+offset_bottom = 112.0
+
+[node name="Label" type="Label" parent="UI/Panel"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 32
+text = "Melons: 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Area2D" parent="." instance=ExtResource("6_ymh28")]
+position = Vector2(3730, 526)
+target_level = ExtResource("7_bmsap")

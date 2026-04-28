@@ -1,0 +1,127 @@
+[gd_scene load_steps=26 format=3 uid="uid://nwm53ysw23i0"]
+
+[ext_resource type="Texture2D" uid="uid://canojreuvgod3" path="res://assets/Sprites/character/fireboy/fireboy_death_01.png" id="1_4tm73"]
+[ext_resource type="Texture2D" uid="uid://bffge15r6y6ie" path="res://assets/Sprites/character/fireboy/fireboy_death_02.png" id="2_h213m"]
+[ext_resource type="Texture2D" uid="uid://bt2j2utpxk8ik" path="res://assets/Sprites/character/fireboy/fireboy_death_03.png" id="3_7qhhx"]
+[ext_resource type="Texture2D" uid="uid://bnondkpj2afdv" path="res://assets/Sprites/character/fireboy/fireboy_death_04.png" id="4_dkmqu"]
+[ext_resource type="Texture2D" uid="uid://dupcilnjxacu5" path="res://assets/Sprites/character/fireboy/fireboy_death_05.png" id="5_g1osw"]
+[ext_resource type="Texture2D" uid="uid://p36y2n6rik7s" path="res://assets/Sprites/character/fireboy/fireboy_death_06.png" id="6_7agyo"]
+[ext_resource type="Texture2D" uid="uid://bel42beancuqg" path="res://assets/Sprites/character/fireboy/fireboy_death_07.png" id="7_d7y7l"]
+[ext_resource type="Texture2D" uid="uid://ccnk6j8toqek7" path="res://assets/Sprites/character/fireboy/fireboy_idle_1.png" id="8_mhrre"]
+[ext_resource type="Texture2D" uid="uid://pywnkm51akh8" path="res://assets/Sprites/character/fireboy/fireboy_idle_2.png" id="9_i1dj2"]
+[ext_resource type="Texture2D" uid="uid://dbffbxgiivlss" path="res://assets/Sprites/character/fireboy/fireboy_idle_3.png" id="10_s8gpa"]
+[ext_resource type="Texture2D" uid="uid://cgeq4ts4t3th6" path="res://assets/Sprites/character/fireboy/fireboy_idle_4.png" id="11_43pl5"]
+[ext_resource type="Texture2D" uid="uid://2bcrvtaep44i" path="res://assets/Sprites/character/fireboy/fireboy_idle_5.png" id="12_jmqax"]
+[ext_resource type="Texture2D" uid="uid://cyeuxx8jcp21n" path="res://assets/Sprites/character/fireboy/fireboy_idle_6.png" id="13_jtg4f"]
+[ext_resource type="Texture2D" uid="uid://cjdrrj42kqs76" path="res://assets/Sprites/character/fireboy/fireboy_idle_7.png" id="14_8j1k1"]
+[ext_resource type="Texture2D" uid="uid://c83jigg40vhbw" path="res://assets/Sprites/character/fireboy/fireboy_idle_8.png" id="15_duqtx"]
+[ext_resource type="Texture2D" uid="uid://cucmf1f2veh4j" path="res://assets/Sprites/character/fireboy/fireboy_run_01.png" id="16_7ofyk"]
+[ext_resource type="Texture2D" uid="uid://cnwyw8lfxfr5s" path="res://assets/Sprites/character/fireboy/fireboy_run_02.png" id="17_o4b21"]
+[ext_resource type="Texture2D" uid="uid://b1wlukd7pyavi" path="res://assets/Sprites/character/fireboy/fireboy_run_03.png" id="18_3i5au"]
+[ext_resource type="Texture2D" uid="uid://bxfduffy5xc4p" path="res://assets/Sprites/character/fireboy/fireboy_run_04.png" id="19_5jg02"]
+[ext_resource type="Texture2D" uid="uid://y7sjlchukybe" path="res://assets/Sprites/character/fireboy/fireboy_run_05.png" id="20_oxuk1"]
+[ext_resource type="Texture2D" uid="uid://brygv6ke5m5w3" path="res://assets/Sprites/character/fireboy/fireboy_run_06.png" id="21_7hgg1"]
+[ext_resource type="Texture2D" uid="uid://bxct2srujkho2" path="res://assets/Sprites/character/fireboy/fireboy_run_07.png" id="22_7vjfk"]
+[ext_resource type="Texture2D" uid="uid://qlyyyq0km8ck" path="res://assets/Sprites/character/fireboy/fireboy_run_08.png" id="23_jm45s"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bksun"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_4tm73")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_h213m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_7qhhx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_dkmqu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_g1osw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_7agyo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_d7y7l")
+}],
+"loop": true,
+"name": &"death",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_mhrre")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_i1dj2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_s8gpa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_43pl5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_jmqax")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_jtg4f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_8j1k1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_duqtx")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_7ofyk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_o4b21")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_3i5au")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_5jg02")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_oxuk1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_7hgg1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_7vjfk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_jm45s")
+}],
+"loop": true,
+"name": &"run",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_p2cll"]
+radius = 26.0
+height = 80.0
+
+[node name="fireboy" type="CharacterBody2D"]
+collision_mask = 254
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_bksun")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 34)
+shape = SubResource("CapsuleShape2D_p2cll")

@@ -1,0 +1,337 @@
+[gd_scene load_steps=39 format=3 uid="uid://dy4tcrcebsrgs"]
+
+[ext_resource type="Script" path="res://bird.gd" id="1_fpw1k"]
+[ext_resource type="Texture2D" uid="uid://djh3qdh5blqxe" path="res://Assets/Animations/bird-sitting-Sheet.png" id="2_1g5gb"]
+[ext_resource type="Texture2D" uid="uid://b4i2itk0j8wxw" path="res://Assets/Animations/bird-flying-Sheet.png" id="3_fncvb"]
+[ext_resource type="Texture2D" uid="uid://cuiki8agospea" path="res://Assets/Animations/bird-dead.png" id="3_sidx6"]
+[ext_resource type="Texture2D" uid="uid://cbotmnt0tclx3" path="res://Assets/Animations/feathers-Sheet.png" id="4_5jcfg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_axgg1"]
+atlas = ExtResource("2_1g5gb")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lxyx4"]
+atlas = ExtResource("2_1g5gb")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kyuxl"]
+atlas = ExtResource("2_1g5gb")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ogihx"]
+atlas = ExtResource("2_1g5gb")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v2p2n"]
+atlas = ExtResource("2_1g5gb")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wlmvq"]
+atlas = ExtResource("2_1g5gb")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_00khd"]
+atlas = ExtResource("2_1g5gb")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_htm32"]
+atlas = ExtResource("2_1g5gb")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_amebp"]
+atlas = ExtResource("2_1g5gb")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e4pew"]
+atlas = ExtResource("2_1g5gb")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7wtd6"]
+atlas = ExtResource("2_1g5gb")
+region = Rect2(320, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ukv2h"]
+atlas = ExtResource("2_1g5gb")
+region = Rect2(352, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lfa4g"]
+atlas = ExtResource("3_sidx6")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1tw7u"]
+atlas = ExtResource("4_5jcfg")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c28bi"]
+atlas = ExtResource("4_5jcfg")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hnsmu"]
+atlas = ExtResource("4_5jcfg")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rudv5"]
+atlas = ExtResource("4_5jcfg")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c2udl"]
+atlas = ExtResource("4_5jcfg")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bvdoo"]
+atlas = ExtResource("4_5jcfg")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hlg7h"]
+atlas = ExtResource("4_5jcfg")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vja71"]
+atlas = ExtResource("4_5jcfg")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s48a5"]
+atlas = ExtResource("4_5jcfg")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8vpqq"]
+atlas = ExtResource("3_fncvb")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5cgm2"]
+atlas = ExtResource("3_fncvb")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_samjp"]
+atlas = ExtResource("3_fncvb")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_egvje"]
+atlas = ExtResource("3_fncvb")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qnnu1"]
+atlas = ExtResource("3_fncvb")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vwow4"]
+atlas = ExtResource("3_fncvb")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kgbrr"]
+atlas = ExtResource("3_fncvb")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mrj56"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_axgg1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lxyx4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kyuxl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ogihx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v2p2n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wlmvq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_00khd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_htm32")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_amebp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e4pew")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7wtd6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ukv2h")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lfa4g")
+}],
+"loop": true,
+"name": &"dying",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1tw7u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c28bi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hnsmu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rudv5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c2udl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bvdoo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hlg7h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vja71")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s48a5")
+}],
+"loop": true,
+"name": &"feathers",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8vpqq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5cgm2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_samjp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_egvje")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qnnu1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vwow4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kgbrr")
+}],
+"loop": true,
+"name": &"flying",
+"speed": 20.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_d11s5"]
+radius = 16.6314
+height = 67.9473
+
+[sub_resource type="GDScript" id="GDScript_ir5hk"]
+resource_name = "BirdStateMachine"
+script/source = "extends StateMachine
+
+func _ready():
+	add_state(\"idle\")
+	add_state(\"flying\")
+	add_state(\"dying\")
+	add_state(\"dead\")
+	call_deferred(\"_set_state\", states.idle)
+	
+func _input(event):
+	if([states.idle, states.flying, states.dying].has(state)):
+		pass
+func _state_logic(delta):
+	parent._apply_movement()
+func _get_transition(delta):
+	match state:
+		states.idle:
+			if parent.velocity.x != 0:
+				return states.flying
+			if parent.shouldDie == true:
+				return states.dying
+		states.flying:
+			if parent.velocity.x == 0:
+				return states.idle
+			if parent.shouldDie == true:
+				return states.dying
+		states.dying:
+			if parent.velocity.y == 0:
+				return states.dead
+	return null
+				
+func _enter_state(new_state, old_state):
+	match new_state:
+		states.idle:
+			parent.bird_animation.animation = \"default\"
+		states.flying:
+			parent.bird_animation.animation = \"flying\"
+		states.dying:
+			parent.bird_animation.animation = \"dying\"
+			parent.applyGravity = true
+			parent.spawnFeathers()
+			SignalBus.enemy_died.emit(parent)
+		states.dead:
+				parent.audio_stream_player_2d.stream = load(\"res://Assets/Audio/bird-drop.wav\")
+				parent.audio_stream_player_2d.play()
+				var deadBirdScene = preload(\"res://dead_bird.tscn\").instantiate()
+				deadBirdScene.global_position = parent.global_position
+				parent.get_parent().add_child(deadBirdScene)
+				deadBirdScene._deleteBird(parent)
+func _exit_state(old_state, new_state):
+	pass
+"
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_duanv"]
+radius = 21.0238
+
+[node name="Bird" type="CharacterBody2D" groups=["bird"]]
+texture_filter = 1
+position = Vector2(120, 436)
+scale = Vector2(0.3, 0.3)
+collision_layer = 17
+collision_mask = 17
+script = ExtResource("1_fpw1k")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+position = Vector2(7, -2)
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_mrj56")
+animation = &"dying"
+autoplay = "default"
+frame_progress = 0.410642
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-6.66668, -6.66669)
+scale = Vector2(-1.80381, 0.686807)
+shape = SubResource("CapsuleShape2D_d11s5")
+
+[node name="RayCast2D" type="RayCast2D" parent="."]
+collision_mask = 34
+
+[node name="FleeRayCast2D" type="RayCast2D" parent="."]
+
+[node name="BirdStateMachine" type="Node" parent="."]
+script = SubResource("GDScript_ir5hk")
+
+[node name="Area2D" type="Area2D" parent="."]
+position = Vector2(-14, -8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(6, -1)
+shape = SubResource("CircleShape2D_duanv")
+disabled = true
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

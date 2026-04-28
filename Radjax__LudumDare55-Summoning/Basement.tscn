@@ -1,0 +1,176 @@
+[gd_scene load_steps=15 format=3 uid="uid://cx1r4pnyfsu07"]
+
+[ext_resource type="PackedScene" uid="uid://bntk756w783ys" path="res://cat.tscn" id="1_wljhc"]
+[ext_resource type="Texture2D" uid="uid://c5t2rqpdwkpfi" path="res://Assets/Tileset/basement-full-tiles.png" id="2_1e02j"]
+[ext_resource type="Texture2D" uid="uid://bf6m7xwveu75v" path="res://Assets/Tileset/basement-box.png" id="3_ourdn"]
+[ext_resource type="Texture2D" uid="uid://cv73t374yej5e" path="res://Assets/Tileset/basement-box-stacked.png" id="4_2llxw"]
+[ext_resource type="PackedScene" uid="uid://dy4tcrcebsrgs" path="res://bird.tscn" id="5_ypxoj"]
+[ext_resource type="Texture2D" uid="uid://dkc2xrwqwmou" path="res://Assets/Animations/pentagram-Sheet.png" id="6_yu8b2"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xn52s"]
+texture = ExtResource("3_ourdn")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:0/0/physics_layer_0/angular_velocity = 0.0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -7.24784, 16, -7.07107, 16, 16, -16, 16)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_d5wm6"]
+texture = ExtResource("4_2llxw")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:0/0/physics_layer_0/angular_velocity = 0.0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(16, 5.875, -16, 6, -16, 16, 16, 16)
+0:1/0 = 0
+0:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:1/0/physics_layer_0/angular_velocity = 0.0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1snre"]
+texture = ExtResource("2_1e02j")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:0/0/physics_layer_0/angular_velocity = 0.0
+1:0/0 = 0
+1:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+1:0/0/physics_layer_0/angular_velocity = 0.0
+2:0/0 = 0
+2:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+2:0/0/physics_layer_0/angular_velocity = 0.0
+3:0/0 = 0
+3:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+3:0/0/physics_layer_0/angular_velocity = 0.0
+4:0/0 = 0
+4:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+4:0/0/physics_layer_0/angular_velocity = 0.0
+5:0/0 = 0
+5:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+5:0/0/physics_layer_0/angular_velocity = 0.0
+0:1/0 = 0
+0:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:1/0/physics_layer_0/angular_velocity = 0.0
+1:1/0 = 0
+1:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+1:1/0/physics_layer_0/angular_velocity = 0.0
+2:1/0 = 0
+2:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+2:1/0/physics_layer_0/angular_velocity = 0.0
+3:1/0 = 0
+3:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+3:1/0/physics_layer_0/angular_velocity = 0.0
+4:1/0 = 0
+4:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+4:1/0/physics_layer_0/angular_velocity = 0.0
+5:1/0 = 0
+5:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+5:1/0/physics_layer_0/angular_velocity = 0.0
+0:2/0 = 0
+0:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:2/0/physics_layer_0/angular_velocity = 0.0
+1:2/0 = 0
+1:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+1:2/0/physics_layer_0/angular_velocity = 0.0
+2:2/0 = 0
+2:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+2:2/0/physics_layer_0/angular_velocity = 0.0
+3:2/0 = 0
+3:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+3:2/0/physics_layer_0/angular_velocity = 0.0
+4:2/0 = 0
+4:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+4:2/0/physics_layer_0/angular_velocity = 0.0
+5:2/0 = 0
+5:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+5:2/0/physics_layer_0/angular_velocity = 0.0
+0:3/0 = 0
+0:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:3/0/physics_layer_0/angular_velocity = 0.0
+1:3/0 = 0
+1:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+1:3/0/physics_layer_0/angular_velocity = 0.0
+2:3/0 = 0
+2:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+2:3/0/physics_layer_0/angular_velocity = 0.0
+3:3/0 = 0
+3:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+3:3/0/physics_layer_0/angular_velocity = 0.0
+4:3/0 = 0
+4:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+4:3/0/physics_layer_0/angular_velocity = 0.0
+5:3/0 = 0
+5:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+5:3/0/physics_layer_0/angular_velocity = 0.0
+
+[sub_resource type="TileSet" id="TileSet_bo52p"]
+tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 1
+sources/3 = SubResource("TileSetAtlasSource_xn52s")
+sources/4 = SubResource("TileSetAtlasSource_d5wm6")
+sources/5 = SubResource("TileSetAtlasSource_1snre")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_328k6"]
+atlas = ExtResource("6_yu8b2")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_coqi3"]
+atlas = ExtResource("6_yu8b2")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yaro1"]
+atlas = ExtResource("6_yu8b2")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wapa4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_328k6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_coqi3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yaro1")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Basement" type="Node"]
+
+[node name="Cat" parent="." instance=ExtResource("1_wljhc")]
+position = Vector2(158, 101)
+scale = Vector2(1, 1)
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+texture_filter = 1
+motion_mirroring = Vector2(192, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer"]
+texture = ExtResource("2_1e02j")
+centered = false
+
+[node name="TileMap" type="TileMap" parent="."]
+z_index = 1
+texture_filter = 1
+tile_set = SubResource("TileSet_bo52p")
+format = 2
+layer_0/tile_data = PackedInt32Array(196608, 4, 0, 262144, 4, 1, 196609, 4, 0, 262145, 4, 1, 196610, 4, 0, 262146, 4, 1, 196611, 4, 0, 262147, 4, 1, 196612, 4, 0, 262148, 4, 1, 196613, 4, 0, 262149, 4, 1, 196614, 4, 0, 262150, 4, 1, 196615, 4, 0, 262151, 4, 1, 196616, 4, 0, 262152, 4, 1, 196617, 4, 0, 262153, 4, 1)
+
+[node name="Owner" parent="." instance=ExtResource("5_ypxoj")]
+position = Vector2(264, 106)
+scale = Vector2(0.2, 0.2)
+
+[node name="Pentagram" type="Node" parent="."]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Pentagram"]
+z_index = 3
+texture_filter = 1
+position = Vector2(206, 127)
+sprite_frames = SubResource("SpriteFrames_wapa4")
+autoplay = "default"

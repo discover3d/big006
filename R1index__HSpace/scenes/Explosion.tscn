@@ -1,0 +1,20 @@
+[gd_scene load_steps=2 format=3]
+
+[sub_resource type="Curve" id="1"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+
+[node name="Explosion" type="CPUParticles2D"]
+amount = 64
+lifetime = 0.5
+one_shot = true
+explosiveness = 1.0
+speed_scale = 1.2
+direction = 0.0
+spread = 360.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 150.0
+initial_velocity_max = 300.0
+scale_amount_min = 0.5
+scale_amount_max = 1.2
+color = Color(1, 0.8, 0.3, 1)
+emission_shape = 0

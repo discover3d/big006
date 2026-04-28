@@ -1,0 +1,24 @@
+[gd_scene load_steps=5 format=3 uid="uid://d2mqwgth1xcoo"]
+
+[ext_resource type="Texture2D" uid="uid://drq35mp7h3gpb" path="res://assets/Sprites/Switch/Yellow-Switch-Off-Idle.png" id="1_fjwn5"]
+[ext_resource type="Script" path="res://scripts/lever.gd" id="1_ryqrk"]
+[ext_resource type="Texture2D" uid="uid://02fe5mq0m7he" path="res://assets/Sprites/Switch/Yellow-Switch-Off-On.png" id="2_xwix8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aacp5"]
+size = Vector2(107, 94)
+
+[node name="Lever" type="Area2D"]
+script = ExtResource("1_ryqrk")
+active_texture = ExtResource("2_xwix8")
+idle_texture = ExtResource("1_fjwn5")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_fjwn5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(6.5, 0)
+shape = SubResource("RectangleShape2D_aacp5")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]
+[connection signal="lever_activated" from="." to="." method="lever_activated"]

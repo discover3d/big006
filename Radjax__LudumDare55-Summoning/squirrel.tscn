@@ -1,0 +1,235 @@
+[gd_scene load_steps=26 format=3 uid="uid://dxd6b0w7bn12h"]
+
+[ext_resource type="Script" path="res://squirrel.gd" id="1_klm15"]
+[ext_resource type="Texture2D" uid="uid://d13bdmkijpt2g" path="res://Assets/Animations/squirrel-sitting-Sheet.png" id="1_ym3ct"]
+[ext_resource type="Texture2D" uid="uid://byi6ydn2xcnsi" path="res://Assets/Animations/squirrel-throwing-Sheet.png" id="3_b03s6"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jt7m4"]
+atlas = ExtResource("1_ym3ct")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mrgvk"]
+atlas = ExtResource("1_ym3ct")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lowy1"]
+atlas = ExtResource("1_ym3ct")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0pd5r"]
+atlas = ExtResource("1_ym3ct")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ldnbp"]
+atlas = ExtResource("1_ym3ct")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ab41i"]
+atlas = ExtResource("1_ym3ct")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tliln"]
+atlas = ExtResource("3_b03s6")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oc50a"]
+atlas = ExtResource("3_b03s6")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q7lxu"]
+atlas = ExtResource("3_b03s6")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ae5l3"]
+atlas = ExtResource("3_b03s6")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m4a11"]
+atlas = ExtResource("3_b03s6")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yjccc"]
+atlas = ExtResource("3_b03s6")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7gu12"]
+atlas = ExtResource("3_b03s6")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gjl8g"]
+atlas = ExtResource("3_b03s6")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cdy5g"]
+atlas = ExtResource("3_b03s6")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c2bce"]
+atlas = ExtResource("3_b03s6")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7qurc"]
+atlas = ExtResource("3_b03s6")
+region = Rect2(320, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y10rs"]
+atlas = ExtResource("3_b03s6")
+region = Rect2(352, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_508w2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jt7m4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mrgvk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lowy1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0pd5r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ldnbp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ab41i")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tliln")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oc50a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q7lxu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ae5l3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m4a11")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yjccc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7gu12")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gjl8g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cdy5g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c2bce")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7qurc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y10rs")
+}],
+"loop": false,
+"name": &"throwing",
+"speed": 30.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7k6ot"]
+size = Vector2(36, 34)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bhuny"]
+radius = 4.0
+
+[sub_resource type="GDScript" id="GDScript_3qju4"]
+resource_name = "SquirrelStateMachine"
+script/source = "extends StateMachine
+
+
+func _ready():
+	add_state(\"idle\")
+	add_state(\"throwing\")
+	add_state(\"dying\")
+	call_deferred(\"_set_state\", states.idle)
+	
+func _input(event):
+	if([states.idle, states.throwing, states.dying].has(state)):
+		pass
+func _state_logic(delta):
+	pass
+	#parent._apply_movement()
+func _get_transition(delta):
+	match state:
+		states.idle:
+			var test = parent._should_throw()
+			if parent._should_throw():
+				return states.throwing
+		states.throwing:
+			var test = parent.squirrel_animation.is_playing()
+			if !parent.squirrel_animation.is_playing():
+				return states.idle
+	return null
+				
+func _enter_state(new_state, old_state):
+	match new_state:
+		states.idle:
+			parent.squirrel_animation.animation = \"default\"
+			parent.squirrel_animation.play()
+		states.throwing:
+			parent.squirrel_animation.animation = \"throwing\"
+			parent.throwAnimationComplete = false
+			parent.squirrel_animation.set_frame(0)
+			parent.squirrel_animation.play()
+		states.dying:
+			parent.squirrel_animation.animation = \"dying\"
+			parent.applyGravity = true
+			parent.spawnFeathers()
+			SignalBus.enemy_died.emit(parent)
+func _exit_state(old_state, new_state):
+	match old_state:
+		states.throwing:
+			parent.squirrel_animation.stop()
+			parent.throwAnimationComplete = true;
+			parent._throw_acorn()
+			
+"
+
+[node name="Squirrel" type="CharacterBody2D"]
+position = Vector2(213, 84)
+scale = Vector2(0.5, 0.5)
+collision_layer = 0
+collision_mask = 0
+script = ExtResource("1_klm15")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_508w2")
+animation = &"throwing"
+autoplay = "default"
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(0, 3)
+shape = SubResource("RectangleShape2D_7k6ot")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_bhuny")
+
+[node name="RayCast2D" type="RayCast2D" parent="."]
+scale = Vector2(1, 1.01457)
+collision_mask = 34
+
+[node name="SquirrelStateMachine" type="Node" parent="."]
+script = SubResource("GDScript_3qju4")
+
+[node name="BirdSpawn1" type="Marker2D" parent="."]
+position = Vector2(233, 112)

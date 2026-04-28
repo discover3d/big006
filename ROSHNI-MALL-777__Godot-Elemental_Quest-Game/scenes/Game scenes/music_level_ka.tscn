@@ -1,0 +1,4 @@
+[gd_scene format=3 uid="uid://cguto1ey2dw1r"]
+
+[node name="Music Level ka" type="AudioStreamPlayer2D"]
+autoplay = true

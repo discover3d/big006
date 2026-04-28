@@ -1,0 +1,63 @@
+[gd_scene load_steps=11 format=3 uid="uid://dybhiqfjokxoh"]
+
+[ext_resource type="Script" path="res://scripts/watergirl_door.gd" id="1_bt405"]
+[ext_resource type="Texture2D" uid="uid://bpflrsyi3hjqu" path="res://assets/Sprites/Door/Blue-Door-Idle.png" id="1_hnvlj"]
+[ext_resource type="Texture2D" uid="uid://bbbmf16l63bb0" path="res://assets/Sprites/Door/Blue-Door-Opening-F1.png" id="2_s1lar"]
+[ext_resource type="Texture2D" uid="uid://vld83ge7g1s7" path="res://assets/Sprites/Door/Blue-Door-Opening-F2.png" id="3_wptsu"]
+[ext_resource type="Texture2D" uid="uid://cmj1pmcxfk5w8" path="res://assets/Sprites/Door/Blue-Door-Opening-F3.png" id="4_hsfn4"]
+[ext_resource type="Texture2D" uid="uid://cota5jkyd4cxg" path="res://assets/Sprites/Door/Blue-Door-Opening-F4.png" id="5_g1obr"]
+[ext_resource type="Texture2D" uid="uid://6teinmx5abwc" path="res://assets/Sprites/Door/Blue-Door-Opening-F5.png" id="6_bafjb"]
+[ext_resource type="Texture2D" uid="uid://cwb7r0s1fis5s" path="res://assets/Sprites/Door/Blue-Door-Opening-F6.png" id="7_aaqe3"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ivr3q"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_hnvlj")
+}],
+"loop": true,
+"name": &"close",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_s1lar")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wptsu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_hsfn4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_g1obr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_bafjb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_aaqe3")
+}],
+"loop": true,
+"name": &"open",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xohr1"]
+size = Vector2(110, 120)
+
+[node name="WatergirlDoor" type="Node2D"]
+script = ExtResource("1_bt405")
+required_player = "watergirl"
+
+[node name="DoorSprite" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_ivr3q")
+animation = &"close"
+autoplay = "close"
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(-1, 1)
+shape = SubResource("RectangleShape2D_xohr1")

@@ -1,0 +1,8 @@
+res://
+*.psd
+*.import
+*.ttf
+icons.pngs/
+.DS_Store
+*.dmg
+*.cfg

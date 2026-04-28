@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://dv40nce6njh3b"]
+
+[ext_resource type="Texture2D" uid="uid://dedxirltgcp1f" path="res://icon.svg" id="1_3rksv"]
+
+[node name="heart_gui" type="Panel"]
+self_modulate = Color(1, 1, 1, 0)
+anchors_preset = -1
+anchor_right = 0.008
+anchor_bottom = 0.015
+offset_right = 0.783999
+offset_bottom = 0.28
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(5, 5)
+scale = Vector2(0.0664062, 0.0703125)
+texture = ExtResource("1_3rksv")

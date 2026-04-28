@@ -1,0 +1,82 @@
+[gd_scene load_steps=4 format=3 uid="uid://5we8elyj24ip"]
+
+[ext_resource type="Texture2D" uid="uid://bh6qi80eqqmw4" path="res://Assets/UI/grimoire-page.png" id="1_7hx1d"]
+[ext_resource type="Script" path="res://dialogue_container.gd" id="1_7j1jj"]
+[ext_resource type="FontFile" uid="uid://dywj8tv68ypya" path="res://Assets/UI/FontMap_Evil_V1.png" id="3_ccw0y"]
+
+[node name="DialogueContainer" type="Control"]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 160.0
+offset_bottom = 128.0
+script = ExtResource("1_7j1jj")
+
+[node name="DialogueBox1" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 160.0
+offset_bottom = 129.0
+
+[node name="NinePatchRect" type="NinePatchRect" parent="DialogueBox1"]
+texture_filter = 1
+layout_mode = 0
+offset_right = 224.0
+offset_bottom = 128.0
+texture = ExtResource("1_7hx1d")
+region_rect = Rect2(0, 0, 160, 128)
+patch_margin_left = 62
+patch_margin_right = 93
+patch_margin_bottom = 4
+
+[node name="RichTextLabel" type="RichTextLabel" parent="DialogueBox1"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 72.0
+offset_top = 24.0
+offset_right = 187.0
+offset_bottom = 60.0
+theme_override_fonts/normal_font = ExtResource("3_ccw0y")
+theme_override_font_sizes/normal_font_size = 0
+text = "Collect the sacrifices...."
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="DialogueBox1"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 37.0
+offset_top = 68.0
+offset_right = 152.0
+offset_bottom = 104.0
+theme_override_fonts/normal_font = ExtResource("3_ccw0y")
+theme_override_font_sizes/normal_font_size = 0
+text = "You will be rewarded"
+
+[node name="DialogueBox2" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 160.0
+offset_bottom = 129.0
+
+[node name="NinePatchRect" type="NinePatchRect" parent="DialogueBox2"]
+texture_filter = 1
+layout_mode = 0
+offset_right = 224.0
+offset_bottom = 128.0
+texture = ExtResource("1_7hx1d")
+region_rect = Rect2(0, 0, 160, 128)
+patch_margin_left = 62
+patch_margin_right = 93
+patch_margin_bottom = 4
+
+[node name="RichTextLabel" type="RichTextLabel" parent="DialogueBox2"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 61.0
+offset_top = 51.0
+offset_right = 176.0
+offset_bottom = 87.0
+theme_override_fonts/normal_font = ExtResource("3_ccw0y")
+theme_override_font_sizes/normal_font_size = 0
+text = "Proceed with Caution..."

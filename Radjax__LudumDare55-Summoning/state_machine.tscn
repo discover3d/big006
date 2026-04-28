@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://05n43met1ex6"]
+
+[ext_resource type="Script" path="res://StateMachine.gd" id="1_tap41"]
+
+[node name="StateMachine" type="Node"]
+script = ExtResource("1_tap41")

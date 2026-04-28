@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3 uid="uid://ld6gqh20wykb"]
+
+[ext_resource type="PackedScene" uid="uid://boknasyoqcqwm" path="res://scenes/player.tscn" id="1_xaynn"]
+[ext_resource type="PackedScene" uid="uid://f5awhxdqgkdd" path="res://scenes/first_level.tscn" id="2_tdj57"]
+[ext_resource type="PackedScene" uid="uid://5prh5nqr8de3" path="res://scenes/UI/health_ui.tscn" id="3_kynyv"]
+
+[node name="main" type="Node2D"]
+
+[node name="player" parent="." groups=["player"] instance=ExtResource("1_xaynn")]
+position = Vector2(103, 551)
+
+[node name="first_level" parent="." instance=ExtResource("2_tdj57")]
+position = Vector2(-5, 172)
+
+[node name="CanvasLayer" parent="." instance=ExtResource("3_kynyv")]

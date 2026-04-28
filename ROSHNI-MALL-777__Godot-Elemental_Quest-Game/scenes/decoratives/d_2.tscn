@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cwb52ya4rd2iu"]
+
+[ext_resource type="Texture2D" uid="uid://c2ejvxrlelo57" path="res://assets/Sprites/Decoratives-1-dried root.png" id="1_u7an0"]
+
+[node name="D2" type="Sprite2D"]
+texture = ExtResource("1_u7an0")

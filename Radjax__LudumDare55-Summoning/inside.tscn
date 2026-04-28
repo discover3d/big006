@@ -1,0 +1,45 @@
+[gd_scene load_steps=5 format=3 uid="uid://dk013hke4lao4"]
+
+[ext_resource type="PackedScene" uid="uid://bntk756w783ys" path="res://cat.tscn" id="1_l2i1a"]
+[ext_resource type="Texture2D" uid="uid://euhs58rtvfy2" path="res://Assets/Tileset/attic-ground.png" id="2_x0u8l"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6uiok"]
+texture = ExtResource("2_x0u8l")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:0/0/physics_layer_0/angular_velocity = 0.0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:0/0 = 0
+1:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+1:0/0/physics_layer_0/angular_velocity = 0.0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:1/0 = 0
+0:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:1/0/physics_layer_0/angular_velocity = 0.0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:1/0 = 0
+1:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+1:1/0/physics_layer_0/angular_velocity = 0.0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+
+[sub_resource type="TileSet" id="TileSet_kys4b"]
+tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_6uiok")
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Cat" parent="." instance=ExtResource("1_l2i1a")]
+position = Vector2(39, 117)
+
+[node name="ColorRect" type="ColorRect" parent="."]
+z_index = -1
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(12.6, 4.88)
+
+[node name="GroundTilemap" type="TileMap" parent="."]
+tile_set = SubResource("TileSet_kys4b")
+format = 2
+layer_0/tile_data = PackedInt32Array(327680, 0, 0, 327681, 0, 0, 327682, 0, 0, 327683, 0, 0, 327684, 0, 0, 327685, 0, 0, 327686, 0, 0, 327687, 0, 0, 327688, 0, 0, 327689, 0, 0, 327690, 0, 0, 327691, 0, 0, 327692, 0, 0, 327693, 0, 0, 327694, 0, 0, 327695, 0, 0)
